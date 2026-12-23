@@ -81,7 +81,7 @@ export default function App() {
   <header className="nav">
     <a href="#hero" className="brand">
       <img src="images/gir-family.svg" alt="AgriDairy Logo" className="brand-mark" />
-      <span>AgriDairy<small>PURE · A2 GIR · ORGANIC</small></span>
+      <span>A2Dairy<small>PURE · A2 GIR · ORGANIC</small></span>
     </a>
 
     <nav className={`navlinks ${menu ? 'open' : ''}`} id="navlinks">
